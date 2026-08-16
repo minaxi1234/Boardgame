@@ -124,7 +124,7 @@
   </repository>
   <snapshotRepository>
     <id>maven-snapshots</id>
-    <urlhttp://15.206.171.228:8081/repository/maven-snapshots/</url>
+    <url>http://15.206.171.228:8081/repository/maven-snapshots/</url>
   </snapshotRepository>
 </distributionManagement>
 
